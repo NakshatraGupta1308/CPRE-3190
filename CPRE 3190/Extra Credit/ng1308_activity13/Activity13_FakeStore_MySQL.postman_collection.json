@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "Activity 13 - FakeStore Catalog (Express + MySQL) - ng1308",
+    "description": "Author: Nakshatra Gupta\nISU Netid: ng1308@iastate.edu\nDate: Dec 03, 2026\n\nRun in order: GET all, GET one, POST 19, PUT 19, DELETE 19.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET all products",
+      "request": { "method": "GET", "url": "http://localhost:8081/catalog" }
+    },
+    {
+      "name": "GET product 1",
+      "request": { "method": "GET", "url": "http://localhost:8081/catalog/1" }
+    },
+    {
+      "name": "POST new product 19",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": 19,\n  \"title\": \"Opna Women's Short Sleeve Moisture\",\n  \"price\": 7.95,\n  \"description\": \"100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash & Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort\",\n  \"category\": \"women's clothing\",\n  \"image\": \"https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png\",\n  \"rating\": 4.5\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "http://localhost:8081/catalog"
+      }
+    },
+    {
+      "name": "PUT update product 19 (title, price, rating)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Opna Women's Short Sleeve Moisture FOR SUMMER\",\n  \"price\": 5.15,\n  \"rating\": 5.5\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": "http://localhost:8081/catalog/19"
+      }
+    },
+    {
+      "name": "DELETE product 19",
+      "request": { "method": "DELETE", "url": "http://localhost:8081/catalog/19" }
+    }
+  ]
+}
